@@ -1,3 +1,5 @@
+# Design Specification
+
 **Project & Repository:** `elahi_rv32e` https://github.com/fazlayelahi29/elahi_rv32e 
 
   

@@ -1,3 +1,5 @@
+# Design and Implementation Manual 
+
 **Project and Repository Identifier:** `elahi_rv32e` https://github.com/fazlayelahi29/elahi_rv32e 
   
 
@@ -19,36 +21,6 @@
 
 **Verified Signoff Baseline:** `50.0 MHz` (`20.0 ns` period) | `13 / 13` Zero-Violation Physical, Electrical, Timing, DRC, and LVS Signoff Gates | `12 / 12` Post-Layout Gate-Level Simulation (GLS) Exact Cycle Parity
 
-  
-
-## Table of Contents
-
-1. [Chapter 1 — Workstation Architecture, Hardware Envelope, and Clean-Slate Environment Preparation](https://www.google.com/search?q=%23chapter-1--workstation-architecture-hardware-envelope-and-clean-slate-environment-preparation)
-    
-2. [Chapter 2 — Containerized Silicon Ecosystem Operation and PDK Configuration](https://www.google.com/search?q=%23chapter-2--containerized-silicon-ecosystem-operation-and-pdk-configuration)
-    
-3. [Chapter 3 — Project Scaffolding, Legal Attribution, and Build Entry Points](https://www.google.com/search?q=%23chapter-3--project-scaffolding-legal-attribution-and-build-entry-points)
-    
-4. [Chapter 4 — Modular Verilog-2001 RTL Implementation (`src/`)](https://www.google.com/search?q=%23chapter-4--modular-verilog-2001-rtl-implementation-src)
-    
-5. [Chapter 5 — Self-Checking Verification Infrastructure (`test/`)](https://www.google.com/search?q=%23chapter-5--self-checking-verification-infrastructure-test)
-    
-6. [Chapter 6 — Explicit Timing Constraints (`constraints/`) and LibreLane Physical Closure Configuration (`config.json`)](https://www.google.com/search?q=%23chapter-6--explicit-timing-constraints-constraints-and-librelane-physical-closure-configuration-configjson)
-    
-7. [Chapter 7 — End-to-End Flow Automation Suite (`scripts/*.sh` and `run.sh`)](https://www.google.com/search?q=%23chapter-7--end-to-end-flow-automation-suite-scriptssh-and-runsh)
-    
-8. [Chapter 8 — Execution of Pre-Silicon Verification (`./run.sh sim`)](https://www.google.com/search?q=%23chapter-8--execution-of-pre-silicon-verification-runsh-sim)
-    
-9. [Chapter 9 — Execution of RTL-to-GDSII Physical Hardening (`./run.sh harden`) and Multi-Corner Closure Methodology](https://www.google.com/search?q=%23chapter-9--execution-of-rtl-to-gdsii-physical-hardening-runsh-harden-and-multi-corner-closure-methodology)
-    
-10. [Chapter 10 — Automated 13-Gate Signoff Audit, Report Generation, and Post-Layout Gate-Level Simulation (`./run.sh gls` and `./run.sh verify`)](https://www.google.com/search?q=%23chapter-10--automated-13-gate-signoff-audit-report-generation-and-post-layout-gate-level-simulation-runsh-gls-and-runsh-verify)
-    
-11. [Chapter 11 — Interactive Graphical Inspection, Waveform Generation, and Media Documentation (`./run.sh gui`)](https://www.google.com/search?q=%23chapter-11--interactive-graphical-inspection-waveform-generation-and-media-documentation-runsh-gui)
-    
-12. [Chapter 12 — Repository Hygiene, Public GitHub Publication, `v1.0` Release Archival, and Lifecycle Maintenance](https://www.google.com/search?q=%23chapter-12--repository-hygiene-public-github-publication-v10-release-archival-and-lifecycle-maintenance)
-    
-13. [Chapter 13 — Diagnostic Troubleshooting, Benign Flow Warnings, and Consolidated Execution Reference](https://www.google.com/search?q=%23chapter-13--diagnostic-troubleshooting-benign-flow-warnings-and-consolidated-execution-reference)
-    
 
 ## Chapter 1 — Workstation Architecture, Hardware Envelope, and Clean-Slate Environment Preparation
 
